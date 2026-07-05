@@ -1,0 +1,21 @@
+grant_id,grantee,country,region,support_type,amount_usd,duration_months,start_date,status,program_area,primary_outcome,secondary_outcome,tagged_indicators,tagging_status
+G001,South Asia Heat-Health Initiative,India,South Asia,Core support,1500000,24,2024-02-01,Active,Health system resilience,O1,,I1.1;I1.2;I1.4,Tagged
+G002,ASEAN Climate-Health Knowledge Hub,Regional (Jakarta),SE Asia,General operating support,1000000,24,2024-01-15,Active,Evidence & policy,O3,,I3.1;I3.2;I3.4,Tagged
+G003,Himalayan Health Systems Network,Nepal,South Asia,Core support,1000000,24,2024-03-01,Active,Health system resilience,O1,,I1.1;I1.3,Tagged
+G004,Mekong Resilience Institute,Vietnam,SE Asia,Project support,750000,24,2024-04-01,Active,Health systems & community preparedness,O1,O2,I1.2;I2.2;I2.4,Tagged
+G005,South Asia Climate-Health Policy Coalition,Regional (Delhi),South Asia,Core support,750000,24,2024-02-15,Active,Evidence & policy,O3,,I3.1;I3.3;I3.4,Tagged
+G006,Mahaweli Basin Health Resilience Trust,Sri Lanka,South Asia,General operating support,500000,24,2024-06-01,Active,Health system resilience,O1,,I1.1;I1.3,Tagged
+G007,Indonesia Archipelago Vector Surveillance Consortium,Indonesia,SE Asia,Project support,500000,24,2024-05-01,Active,Community preparedness & early warning,O2,,I2.1;I2.3,Tagged
+G008,Lanka Climate & Public Health Forum,Sri Lanka,South Asia,Project support,500000,24,2024-07-01,Active,Health systems & policy,O1,O3,I1.1;I3.1,Tagged
+G009,Greater Mekong Climate-Health Data Initiative,Regional (Bangkok),SE Asia,Project support,500000,18,2024-09-01,Active,Evidence & data,O3,,I3.2;I3.3,Tagged
+G010,Deccan Rural Health & Heat Resilience,India,South Asia,Project support,350000,18,2024-08-01,Active,Health systems & community,O1,O2,I1.1;I2.1,Tagged
+G011,Mindanao Community Health & Climate Alliance,Philippines,SE Asia,Project support,300000,24,2024-10-01,Active,Community preparedness,O2,,I2.1;I2.2,Tagged
+G012,Java Coastal Health Preparedness Program,Indonesia,SE Asia,Project support,300000,18,2025-01-01,Active,Community preparedness,O2,,I2.1;I2.4,Tagged
+G013,Kathmandu Valley Air & Health Institute,Nepal,South Asia,Project support,300000,24,2025-03-01,Recently approved,Air quality & health,PENDING,,,Pending review
+G014,Chao Phraya Delta Climate-Health Collaborative,Thailand,SE Asia,Project support,250000,18,2024-11-01,Active,Community preparedness,O2,,I2.1;I2.4,Tagged
+G015,Tonle Sap Health Adaptation Project,Cambodia,SE Asia,Project support,250000,18,2025-02-01,Active,Community preparedness,O2,,I2.2;I2.3,Tagged
+G016,Northeast Cambodia Frontline Health Network,Cambodia,SE Asia,Project support,250000,24,2024-12-01,Active (delayed),Frontline health response,O2,,I2.2;I2.4,Tagged
+G017,Visayas Islands Early-Warning Health Network,Philippines,SE Asia,Project support,250000,18,2025-04-01,Recently approved,Early-warning systems,PENDING,,,Pending review
+G018,Lesser Sunda Health & Community Initiative,Indonesia,SE Asia,Project support,250000,24,2025-01-15,Active,Health systems & community,O1,O2,I1.1;I2.1,Tagged
+G019,Mekong Delta Maternal & Climate Health,Vietnam,SE Asia,Project support,250000,18,2025-05-01,Recently approved,Maternal & community health,PENDING,,,Pending review
+G020,Northern Thailand Highland Health Project,Thailand,SE Asia,Project support,250000,24,2025-03-15,Recently approved,Highland health resilience,PENDING,,,Pending review

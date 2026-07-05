@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="980" height="500" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="490" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">MELA — Architecture</text>
+  <text x="490" y="62" text-anchor="middle" font-size="13" fill="#5f6368">The reviewer chats with MELA. MELA reads the vault and proposes; the reviewer approves.</text>
+
+  <!-- arrow marker -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#9aa0ac"/>
+    </marker>
+  </defs>
+
+  <!-- Box 1: Vault -->
+  <rect x="20" y="110" width="200" height="190" rx="10" fill="#e6f4f1" stroke="#2a9d8f" stroke-width="2"/>
+  <text x="120" y="138" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1f6b5c">1. Synthetic "Fluxx" vault</text>
+  <line x1="40" y1="150" x2="200" y2="150" stroke="#bfe0d9" stroke-width="1"/>
+  <text x="38" y="174" font-size="12" font-weight="600" fill="#1a1a1a">SQLite tables</text>
+  <text x="38" y="192" font-size="11.5" fill="#3a3a3a">Theory of Change</text>
+  <text x="38" y="208" font-size="11.5" fill="#3a3a3a">and grant records</text>
+  <text x="38" y="236" font-size="12" font-weight="600" fill="#1a1a1a">Documents</text>
+  <text x="38" y="254" font-size="11.5" fill="#3a3a3a">proposals, reports,</text>
+  <text x="38" y="270" font-size="11.5" fill="#3a3a3a">field notes</text>
+
+  <!-- Box 2: MCP server -->
+  <rect x="270" y="110" width="200" height="190" rx="10" fill="#e7edfb" stroke="#3b5bdb" stroke-width="2"/>
+  <text x="370" y="138" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2a3c8f">2. MCP server</text>
+  <text x="370" y="156" text-anchor="middle" font-size="11.5" font-style="italic" fill="#5f6368">the "Fluxx connector"</text>
+  <line x1="290" y1="168" x2="450" y2="168" stroke="#c7d3f5" stroke-width="1"/>
+  <text x="288" y="192" font-size="11.5" fill="#3a3a3a">8 read-only tools</text>
+  <text x="288" y="214" font-size="11.5" fill="#3a3a3a">(no write tools =</text>
+  <text x="288" y="230" font-size="11.5" fill="#3a3a3a">read-only by design)</text>
+  <text x="288" y="258" font-size="11.5" fill="#3a3a3a">swappable provider:</text>
+  <text x="288" y="274" font-size="11.5" fill="#3a3a3a">synthetic &#8594; real Fluxx</text>
+
+  <!-- Box 3: Agent -->
+  <rect x="520" y="110" width="200" height="190" rx="10" fill="#ece9fb" stroke="#6a4cd6" stroke-width="2"/>
+  <text x="620" y="138" text-anchor="middle" font-size="14.5" font-weight="700" fill="#4a32a8">3. ADK agent (MELA)</text>
+  <line x1="540" y1="150" x2="700" y2="150" stroke="#d6cdf5" stroke-width="1"/>
+  <text x="538" y="174" font-size="11.5" fill="#3a3a3a">Gemini 2.5 Flash</text>
+  <text x="538" y="196" font-size="11.5" fill="#3a3a3a">system prompt +</text>
+  <text x="538" y="212" font-size="11.5" fill="#3a3a3a">guardrails (identity,</text>
+  <text x="538" y="228" font-size="11.5" fill="#3a3a3a">scope, propose-only)</text>
+  <text x="538" y="252" font-size="11.5" fill="#3a3a3a">routes each request</text>
+  <text x="538" y="268" font-size="11.5" fill="#3a3a3a">to the right skill</text>
+
+  <!-- Box 4: Outputs -->
+  <rect x="770" y="110" width="200" height="190" rx="10" fill="#e9f6ee" stroke="#2e9e57" stroke-width="2"/>
+  <text x="870" y="138" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1f6b3b">4. Outputs</text>
+  <text x="870" y="156" text-anchor="middle" font-size="11.5" font-style="italic" fill="#5f6368">(proposals)</text>
+  <line x1="790" y1="168" x2="950" y2="168" stroke="#bfe3cc" stroke-width="1"/>
+  <text x="788" y="194" font-size="11.5" fill="#3a3a3a">1. Outcome / indicator</text>
+  <text x="788" y="210" font-size="11.5" fill="#3a3a3a">&#160;&#160;&#160;tag suggestions</text>
+  <text x="788" y="234" font-size="11.5" fill="#3a3a3a">2. Indicator updates</text>
+  <text x="788" y="250" font-size="11.5" fill="#3a3a3a">&#160;&#160;&#160;(with citations)</text>
+  <text x="788" y="274" font-size="11.5" fill="#3a3a3a">3. Learning Report</text>
+
+  <!-- arrows between boxes -->
+  <line x1="222" y1="205" x2="266" y2="205" stroke="#9aa0ac" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="472" y1="205" x2="516" y2="205" stroke="#9aa0ac" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="722" y1="205" x2="766" y2="205" stroke="#9aa0ac" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Skills box feeding the agent -->
+  <rect x="470" y="350" width="300" height="74" rx="10" fill="#f1f3f7" stroke="#8a93a6" stroke-width="2"/>
+  <text x="620" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3a3a3a">3 Agent Skills (Markdown)</text>
+  <text x="620" y="398" text-anchor="middle" font-size="11.5" fill="#5f6368">tagging &#183; indicator extraction &#183; learning report</text>
+  <text x="620" y="414" text-anchor="middle" font-size="11" fill="#5f6368">loaded into the agent to guide each workflow</text>
+  <line x1="620" y1="348" x2="620" y2="304" stroke="#9aa0ac" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Human-in-the-loop banner -->
+  <rect x="770" y="350" width="200" height="74" rx="10" fill="#fff8ec" stroke="#e0a93b" stroke-width="2"/>
+  <text x="870" y="374" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8a5a00">Reviewer (interactive)</text>
+  <text x="870" y="394" text-anchor="middle" font-size="11" fill="#7a5a1a">asks, refines, and</text>
+  <text x="870" y="409" text-anchor="middle" font-size="11" fill="#7a5a1a">approves in chat</text>
+  <line x1="870" y1="304" x2="870" y2="346" stroke="#9aa0ac" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="700" y="332" text-anchor="middle" font-size="10" fill="#8a5a00" font-style="italic">two-way conversation</text>
+</svg>
