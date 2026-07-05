@@ -51,8 +51,8 @@ climate-health-agent/
 ├── chat.py                   Interactive chat session with MELA
 ├── setup_vault.py            Builds the synthetic vault (run this first)
 ├── requirements.txt          Python dependencies
-├── architecture.svg          Architecture diagram
-├── agent_design_document.md  Full design rationale (the spec)
+├── architecture.svg          Architecture diagram (editable source)
+├── architecture.png          Architecture diagram (rendered)
 │
 ├── mcp_server/
 │   ├── server.py             The MCP "Fluxx connector": exposes 8 read-only tools
